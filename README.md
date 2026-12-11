@@ -37,6 +37,8 @@ On December 10, 2026, my graded hash-chain construction established a certified 
 
 I investigate security properties across open-source software, blockchain protocols, smart contracts, cryptographic implementations and AI systems. I report findings through authorized disclosure programs and work with maintainers to reproduce and resolve issues.
 
+**[Public security research index](SECURITY_RESEARCH.md)** · Published CVEs, credited fixes, disclosed reports and contest recognition.
+
 ### Selected published CVEs and vendor acknowledgments
 
 | CVE | Project | Finding | Public evidence |
@@ -46,17 +48,13 @@ I investigate security properties across open-source software, blockchain protoc
 | [CVE-2026-48436](https://www.cve.org/CVERecord?id=CVE-2026-48436) | Adobe Content Credentials SDK / C2PA | Improper input validation resulting in a security feature bypass (CVSS 6.5) | [Adobe APSB26-111](https://helpx.adobe.com/security/products/content-authenticity-sdk/apsb26-111.html) |
 | [CVE-2026-9148](https://www.cve.org/CVERecord?id=CVE-2026-9148) | wpDiscuz / WordPress | Unauthenticated stored cross-site scripting (CVSS 7.2, High) | [Wordfence advisory](https://www.wordfence.com/threat-intel/vulnerabilities/id/f509f1c6-6094-434d-8e70-ad8419250aa2) |
 
-### Selected disclosed reports
+### Neo security acknowledgments
 
-| Public report | Program | Severity |
-| --- | --- | --- |
-| [First inbound bridge transfer can lock user funds](https://hackenproof.com/reports/OVLRSCDD-24) | Overlayer | Critical |
-| [Withdrawal replay can lead to loss of vault deposits](https://hackenproof.com/reports/ZNDXSCDD-138) | Zendex | Critical |
-| [Cross-vault collateral accounting can misstate reserve solvency](https://hackenproof.com/reports/RAINUSDR-1248) | Rain | High |
+Neo maintainers credited my reports in three merged fixes covering [P2P block request handling](https://github.com/neo-project/neo/pull/4831), [mapped StdCall argument evaluation](https://github.com/neo-project/neo-devpack-dotnet/pull/2268), and [direct delegate invocation evaluation](https://github.com/neo-project/neo-devpack-dotnet/pull/2270).
 
 ### Research profiles
 
-[HackerOne](https://hackerone.com/mickeyjoe) · [HackenProof](https://hackenproof.com/hackers/mickeyjoe) · [Cantina](https://cantina.xyz/u/mickeyjoe)
+[HackerOne](https://hackerone.com/mickeyjoe) · [HackenProof](https://hackenproof.com/hackers/mickeyjoe) · [Cantina](https://cantina.xyz/u/mickeyjoe) · [Intigriti](https://app.intigriti.com/profile/mickeyjoe) · [Bugcrowd](https://bugcrowd.com/h/mickeyjoe) · [Google Bug Hunters](https://bughunters.google.com/profile/2948bc01-dc50-45d5-8fdd-c817aecc81b0) · [YesWeHack](https://yeswehack.com/hunters/mickeyjoe) · [BugRap](https://bugrap.io/whiteHats/mickeyjoe)
 
 ## Selected engineering work
 
