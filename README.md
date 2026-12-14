@@ -1,8 +1,8 @@
-# Mickey Johnnysson
+# Mickey Joe
 
 **Independent Computer Engineer · Cybersecurity Researcher · Cryptography & Formal Verification**
 
-[GitHub](https://github.com/mickeyjoes) · [X](https://x.com/mickeyjoes) · [LinkedIn](https://www.linkedin.com/in/mickeyjoe/) · [HackerOne](https://hackerone.com/mickeyjoe) · [HackenProof](https://hackenproof.com/hackers/mickeyjoe) · [Cantina](https://cantina.xyz/u/mickeyjoe)
+[mickeyjoe.com](https://mickeyjoe.com/) · [CryptoOps](https://mickeyjoe.com/cryptoops/) · [X](https://x.com/mickeyjoes) · [LinkedIn](https://www.linkedin.com/in/mickeyjoe/) · [HackerOne](https://hackerone.com/mickeyjoe) · [HackenProof](https://hackenproof.com/hackers/mickeyjoe) · [Cantina](https://cantina.xyz/u/mickeyjoe)
 
 I'm a Danish computer engineer with 18+ years of software engineering experience, working at the intersection of cybersecurity, cryptography, blockchain infrastructure and AI-assisted research. My background includes engineering leadership and the development of secure communications, cryptographic libraries and decentralized applications at FortKnoxster and SuperDapp.
 
@@ -20,7 +20,9 @@ Today, I work independently on discovering and responsibly disclosing security v
 
 | Project | Contribution | Status |
 | --- | --- | --- |
-| **Yukon / Eigen Labs — commit.golf** | Graded hash-chain vector commitment with compact openings and a complete Lean certificate for the submitted RISC-V programs. Set the certified #1 record in the 64→32 Product track (30-cycle permutation) on December 10, 2026. | [Verified, merged and promoted · PR #598](https://github.com/Layr-Labs/commit.golf/pull/598) |
+| **[EVMHASH v0.1.0](https://github.com/mickeyjoes/evmhash)** | Pure SLH-DSA-SHA2-128s verification on Ethereum in 3,905 runtime bytes. E0Compact used 560,745 verifier gas on the Glaux 32-byte fixture, 32.18% below Glaux v0.1.0. | **Unaudited research prototype** · [Release and checksums](https://github.com/mickeyjoes/evmhash/releases/tag/v0.1.0) · [Study and limitations](https://mickeyjoe.com/research/evmhash/) |
+| **[Yukon — commit.golf](https://mickeyjoe.com/research/graded-commitments/)** | Three certified first-place results in the 64→32 Product track on December 10, 12 and 14, 2026. The third used two compressions per leaf with partial feed-forward. | [Verified and merged · PR #746](https://github.com/Layr-Labs/commit.golf/pull/746) |
+| **[Yukon — recursion.fast](https://mickeyjoe.com/research/recursive-keccak/)** | H19 reduced the time × proof size product by 31.54% from [my depth-24 entry #140](https://github.com/Layr-Labs/recursion.fast/pull/140) to 418,893.94 s·B. The earlier entry follows [scaraven’s proposal](https://github.com/Layr-Labs/recursion.fast/pull/44). | [Valid certificate · #292](https://github.com/Layr-Labs/recursion.fast/pull/292#issuecomment-7699922328) · Pareto-dominated, no promotion |
 | **Google DeepMind — PaperLib** | Formalized the Reed–Solomon foldable-code construction and its connection to the existing BaseFold soundness development. | [Integrated into PaperLib](https://github.com/google-deepmind/formal-papers/commit/ff6d8602fa354761f2eb32e900f0f6f591020727) |
 | **Solana — Ed25519-PoKoS** | Defensive regression for direct disclosure of complete raw private values in serialized proof openings, with proof-layout and round-trip verification checks. | [Merged · PR #3](https://github.com/solana-program/ed25519-pokos-program/pull/3) |
 | **Lean Ethereum — leanPCS** | Adaptive two-point out-of-domain separation bound in a finite model for polynomial commitment research. | [PR #17 · awaiting review](https://github.com/leanEthereum/leanPCS/pull/17) |
@@ -28,17 +30,19 @@ Today, I work independently on discovering and responsibly disclosing security v
 | **Espresso Systems — Practical Quantum Safe Bitcoin (PQSB)** | Byte-level correctness of selection and pin checks for canonical witnesses of the earlier single-position-pin script, with resource bounds and three fixed-input emitter correspondence certificates. | [PR #32 · awaiting review](https://github.com/EspressoSystems/PQSB/pull/32) |
 | **Lean Ethereum — ots.golf** | One-time signature construction with a Lean proof of an 84-compression upper bound. | [PR #71 · submitted, hosted verifier stopped at preflight](https://github.com/leanEthereum/ots.golf-submissions/pull/71) |
 
-### Featured result: commit.golf
+### Featured result · Two compressions per leaf
 
-On December 10, 2026, my graded hash-chain construction established a certified record of **84,816,807,188,200 byte-cycles**, improving the previous promoted score by **0.8726%**, with **35.08% fewer opening cycles** and **728 fewer proof bytes**. The official verifier accepted the complete Lean certificate, covering the competition's binding, statistical hiding, executable correctness and resource guarantees under its ideal-primitive model.
+On December 14, 2026, my [commit.golf submission #746](https://github.com/Layr-Labs/commit.golf/pull/746) achieved **82,228,619,724,840 byte-cycles**, a **2.5567%** improvement over [0xplemonade’s #712](https://github.com/Layr-Labs/commit.golf/pull/712). Partial feed-forward removed one compression from each 256-byte leaf while retaining one permutation. Across 2²⁴ entries that saved 32,344,665 commitment cycles at the same 66,760-byte proof size. The Lean certificate covers correctness, binding, statistical hiding and resource bounds under the competition’s model.
 
-[Official verification receipt](https://github.com/Layr-Labs/commit.golf/pull/598#issuecomment-7592389040) · [Competition leaderboard](https://www.yukon.org/commit-golf?track=commit-golf-64-32-product) · [Promoted source](https://github.com/Layr-Labs/commit.golf/commit/b86a4e1e1577f565941af1ef22e240fef36c6217)
+Official receipts · [December 10 · #598](https://github.com/Layr-Labs/commit.golf/pull/598#issuecomment-7592389040) · [December 12 · #682](https://github.com/Layr-Labs/commit.golf/pull/682#issuecomment-7657882365) · [December 14 · #746](https://github.com/Layr-Labs/commit.golf/pull/746#issuecomment-7689958776) · [Leaderboard](https://www.yukon.org/commit-golf?track=commit-golf-64-32-product)
 
 ## Security research and responsible disclosure
 
 I investigate security properties across open-source software, blockchain protocols, smart contracts, cryptographic implementations and AI systems. I report findings through authorized disclosure programs and work with maintainers to reproduce and resolve issues.
 
 **[Public security research index](SECURITY_RESEARCH.md)** · Published CVEs, credited fixes, disclosed reports and contest recognition.
+
+[HackenProof](https://hackenproof.com/hackers/mickeyjoe) lists **9 Critical findings** among 27 paid reports. [Cantina](https://cantina.xyz/u/mickeyjoe) lists **17 public findings**, including three credited in Revert v4lend. [Track record and sources](https://mickeyjoe.com/security/#track-record)
 
 ### Selected published CVEs and vendor acknowledgments
 

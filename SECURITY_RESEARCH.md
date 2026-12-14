@@ -1,6 +1,6 @@
 # Public security research
 
-Public vulnerability disclosures and remediation credits for Mickey Johnnysson (`mickeyjoe` on disclosure platforms, `mickeyjoes` on GitHub). Each finding appears once, with related advisories, reports and fixes grouped in the same row.
+Public vulnerability disclosures and remediation credits for Mickey Joe (`mickeyjoe` on disclosure platforms, `mickeyjoes` on GitHub). Each finding appears once, with related advisories, reports and fixes grouped in the same row.
 
 ## Published CVEs
 
@@ -48,6 +48,7 @@ The Rain entries are individually attributed in the public HackenProof contest r
 
 | Project | Recognition | Date | Evidence |
 | --- | --- | --- | --- |
+| Revert v4lend / Cantina | Cantina credited `@mickeyjoe` with three findings (2 High, 1 Medium), all marked as duplicates. | 2026-11-03 (contest ended) | [Official competition leaderboard](https://cantina.xyz/competitions/e275368c-547d-4d91-a418-053ad31082a8/leaderboard) |
 | Reserve Governor / Cantina | The public leaderboard lists `@mickeyjoe` tied for seventh. | 2026-05-10 (contest ended) | [Official competition leaderboard](https://cantina.xyz/competitions/980a5976-9a7d-4014-b2e1-c248b4c6fa44/leaderboard) |
 
 [Back to profile](README.md)
