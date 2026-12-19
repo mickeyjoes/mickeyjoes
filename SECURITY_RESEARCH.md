@@ -46,6 +46,8 @@ The Rain entries are individually attributed in the public HackenProof contest r
 
 ## Other public recognition
 
+GitHub displays the **Security Bug Bounty Hunter** badge under Highlights on [Mickey Joe’s profile](https://github.com/mickeyjoes).
+
 | Project | Recognition | Date | Evidence |
 | --- | --- | --- | --- |
 | Revert v4lend / Cantina | Cantina credited `@mickeyjoe` with three findings (2 High, 1 Medium), all marked as duplicates. | 2026-11-03 (contest ended) | [Official competition leaderboard](https://cantina.xyz/competitions/e275368c-547d-4d91-a418-053ad31082a8/leaderboard) |
